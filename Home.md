@@ -1,0 +1,6 @@
+Welcome to the CoviData wiki!
+This projerct is a web plateform to monitor teh statistics and the news related to SARS-COV-2 pandemic on 2020.
+This project has been built for academic purpose for the 1st year of Master degree on Computer science - Information system and acquaintance - University Abou Bekr Belkaid - Tlemcen  after being tested on a local deployment using  Apache 2.4.35 and MySQL 5.7.24.
+The master branch will goe live to a production environment after the validation of the lecturer.
+
+
